@@ -3,6 +3,13 @@
 The Python Curriculum Update project will make important changes to the Python
 lessons to make it easier to use, update and distribute Python lessons. 
 
+An important goal of the following improvements is to make the lessons more
+usable individually, and also to make them composable; we should be able to 
+create a class by listing an order of lessons, then generating class web pages 
+for that set of lessons. Additonally, with lesson metadata, we should be
+able to include in classes lessons defined in other repositories, by referencing
+the URL of the lesson's git repo. 
+
 # Combine Solutions and Recipes
 
 Currently, the solutions for the recipes are stored in the `solutions` branch of
@@ -120,6 +127,13 @@ replit:
   foo: bar 
 ```
 
+
+# Other Improvements
+
+* Remove all leading underscores from file and directory names.
+* Remove letter prefixes from file names.  
+* Remove all ``__main__`` guards from files.
+* Remove all ``__init__.py`` files, unless the directory is actually a module. 
 
 
 
