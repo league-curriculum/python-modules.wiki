@@ -111,13 +111,13 @@ For trinket:
 
 ```yaml
 trinket:
-	type: python3
+  type: python3
 ```
 
 For Replit:
 ```yaml
 replit:
-	foo: bar 
+  foo: bar 
 ```
 
 
