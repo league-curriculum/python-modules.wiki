@@ -102,7 +102,7 @@ in online editors like Replit that prefer to have only one executable per
 project. Adding metadata solves these problems. 
 
 Every lesson, the lowest level of directory, will have a  metadata file, 
-`.lesson.yaml` that will hold important information about the lesson. 
+`.assignment.yaml` that will hold important information about the lesson. 
 
 
 ```yaml
