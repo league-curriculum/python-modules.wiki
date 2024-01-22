@@ -33,7 +33,7 @@ When the lesson is copied into a module repo, these lines will be removed:
 
 # Restructure Directories and Update Names
 
-Currently, each module is composed
+Currently, each module is composed of subdirectories that have multiple programs:
 
 ```
 $ tree Level0-Module0 
@@ -55,3 +55,11 @@ Level0-Module0
 │   └── _c_flaming_ninja_star.py
 ```
 
+For instance `a_shapes_and_colors.py` and `_b_logical_dot.py` are seperate programs within the `_01_drawing` directory. 
+
+For the directory reorganization we will use this conceptual heirarchy: 
+
+* Level
+	* Module
+		* Lesson
+			* Assignment
